@@ -1,0 +1,150 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="David González" />
+    <meta name="description" content="Documento ayuda.html del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/buscador.js"></script>
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" />
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Menú de inicio">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Información sobre la meteorología">Meteorología</a>
+            <a href="clasificaciones.php" title="Información sobre las clasificaciones">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados">Juegos</a>
+            <a aria-current="page" href="ayuda.html" title="Ayuda de la página">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16"/></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+        </search>
+
+        <a href="php/admin.php" title="Acceso al área de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16"/>Admin</a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Ayuda</h2>
+
+        <p>En esta página se puede encontrar información sobre el proyecto LaVuelta2026 y cómo navegar por el sitio web.</p>
+
+        <section>
+            <h3>Inicio</h3>
+            <p>
+                En esta página se muestra un carrusel con fotografías de La Vuelta 2026 obtenidas de Flickr, que
+                cambian automáticamente cada 3 segundos. También se muestran las últimas noticias sobre La Vuelta 2026
+                y el TUDOR PRO CYCLING TEAM, obtenidas de TheNewsApi, con el titular, la entradilla y el enlace a la fuente de cada noticia.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+            <p>
+                En esta página se muestra la información de Hannes Wilksch, el ciclista del proyecto: sus datos
+                personales con una fotografía que se adapta al tamaño de la pantalla, los equipos en los que ha
+                competido, sus resultados de temporada y una sección multimedia con el vídeo de presentación de su
+                equipo en La Vuelta 2026 y un audio con la historia del equipo.
+            </p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+            <p>
+                En esta página se muestra la información del TUDOR PRO CYCLING TEAM, el equipo del ciclista: sus
+                datos básicos (código UCI, país, director y categoría), el enlace a su ficha en la página oficial de
+                La Vuelta y la alineación real de los ocho corredores que lo representan en La Vuelta 2026,
+                ordenados por dorsal y obtenidos del fichero lavuelta.json.
+            </p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+            <p>
+                En esta página se puede seleccionar el archivo XML de la etapa (etapaEsquema.xml) para mostrar su
+                información: el título de la etapa con su número, salida, meta y fecha, sus datos generales
+                (longitud, desnivel, coordenadas de la salida y de la meta, tiempo del ganador y referencias), las
+                clasificaciones de la etapa, general y general por equipos, las fotografías, el vídeo y el audio de
+                la etapa, el gráfico de su altimetría y un mapa dinámico con el recorrido y el punto de salida.
+            </p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+            <p>
+                En esta página se muestra la información de La Vila Joiosa/Villajoyosa, la ciudad de salida de la
+                etapa: el país, el gentilicio, la población y las coordenadas de un punto central de la ciudad.
+                Además, muestra el tiempo meteorológico actual en la zona de salida, obtenido de OpenWeatherMap:
+                temperatura, sensación térmica, humedad, presión atmosférica, velocidad y dirección del viento y
+                horas de salida y puesta del sol.
+            </p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>
+                En esta página se muestran las clasificaciones oficiales de La Vuelta 2026 tras la última etapa
+                cargada en la base de datos: la clasificación de esa etapa, la clasificación general individual y la
+                clasificación general por equipos. Cada clasificación indica la posición, el dorsal, el ciclista, su
+                país, su equipo y el tiempo (en la de equipos, el código UCI, el equipo y el tiempo total).
+            </p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+            <p>
+                En esta página se puede jugar a un cuestionario de diez preguntas sobre la etapa. Al enviar las
+                respuestas se muestra, debajo del formulario, la puntuación obtenida junto con la dureza y la
+                descripción de la etapa indicadas por el usuario.
+            </p>
+        </section>
+
+        <section>
+            <h3>Admin</h3>
+            <p>
+                Desde el enlace Admin, situado junto al buscador, se accede a la zona privada de administración. Tras
+                iniciar sesión se puede crear, borrar o reinicializar la base de datos, cargar las etapas (CSV), los
+                equipos y corredores (JSON) y los abandonos (XML), y obtener las clasificaciones de las etapas hasta
+                la etapa indicada. Los datos deben cargarse en ese orden: etapas, equipos y corredores, abandonos y
+                clasificaciones.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>David González González</p>
+        <address><a href="mailto:UO291047@uniovi.es">UO291047@uniovi.es</a></address>
+    </footer>
+</body>
+</html>

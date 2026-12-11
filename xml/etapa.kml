@@ -1,0 +1,425 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Recorrido</name>
+      <Style>
+        <LineStyle>
+          <color>ff0000ff</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-0.213006,38.538118,98
+-0.210617,38.569156,259
+-0.126468,38.612964,237
+-0.131854,38.625010,204
+-0.120736,38.650363,229
+-0.110968,38.676353,205
+-0.103679,38.695720,594
+-0.059602,38.723590,619
+-0.070300,38.746550,269
+-0.065584,38.780808,145
+-0.067543,38.817566,144
+-0.121040,38.838427,88
+-0.175283,38.827861,634
+-0.251748,38.796087,629
+-0.269471,38.777216,676
+-0.267911,38.763113,829
+-0.272773,38.753338,730
+-0.271090,38.735777,775
+-0.313692,38.724421,632
+-0.356790,38.720327,545
+-0.344613,38.690370,691
+-0.331509,38.676008,737
+-0.324812,38.650303,1027
+-0.359902,38.678763,693
+-0.400657,38.662617,723
+-0.403961,38.641518,1013
+-0.417615,38.606704,785
+-0.307966,38.590826,450
+-0.273000,38.607625,391
+-0.309540,38.629778,668
+-0.324806,38.650119,1024
+-0.295553,38.652322,1279
+-0.267632,38.649601,1543
+-0.267632,38.649601,1543</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>La Vila Joiosa-Villajoyosa</name>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.213006,38.538118,98</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Finestrat</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.210617,38.569156,259</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Nucia</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.126468,38.612964,237</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Polop</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.131854,38.625010,204</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Callosa d'en Sarrià</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.120736,38.650363,229</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bolulla</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.110968,38.676353,205</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Tárbena</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.103679,38.695720,594</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Coll de Rates</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.059602,38.723590,619</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Parcent</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.070300,38.746550,269</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Orba</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.065584,38.780808,145</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sagra</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.067543,38.817566,144</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pego</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.121040,38.838427,88</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de El Miserat</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.175283,38.827861,634</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alcalá de la Jovada</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.251748,38.796087,629</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Beniaia</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.269471,38.777216,676</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Tollos</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.267911,38.763113,829</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tollos</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.272773,38.753338,730</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fageca</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.271090,38.735777,775</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Quatretondeta</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.313692,38.724421,632</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Gorga</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.356790,38.720327,545</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Benasau</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.344613,38.690370,691</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alcoleja</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.331509,38.676008,737</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Tudons</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.324812,38.650303,1027</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Penáguila</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.359902,38.678763,693</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Benifallim</name>
+      <Style>
+        <IconStyle>
+          <color>ffff0000</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.400657,38.662617,723</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Benifallim</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.403961,38.641518,1013</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Torre de les Maçanes</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.417615,38.606704,785</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Relleu</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.307966,38.590826,450</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sella</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.273000,38.607625,391</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.309540,38.629778,668</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cruce hacia el Alto de Aitana</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.324806,38.650119,1024</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.295553,38.652322,1279</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alto de Aitana</name>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.267632,38.649601,1543</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alto de Aitana-Costa Blanca</name>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-0.267632,38.649601,1543</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
